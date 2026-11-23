@@ -944,7 +944,7 @@
    "youtube",
    "instagram"
   ],
-  "pricing": "ver-sitio",
+  "pricing": "de-pago",
   "desc": "Diseña logos e identidad de marca con IA.",
   "description_en": "Design logos and brand identity with AI."
  },
@@ -959,9 +959,9 @@
    "youtube",
    "instagram"
   ],
-  "pricing": "ver-sitio",
-  "desc": "Generador de logos con IA.",
-  "description_en": "AI logo generator."
+  "pricing": "de-pago",
+  "desc": "Generador de logos con IA: pruebas diseños gratis y pagas una sola vez por los archivos y el kit de marca.",
+  "description_en": "AI logo generator: try designs for free and pay once for the files and brand kit."
  },
  {
   "slug": "socialblade",
@@ -1022,9 +1022,9 @@
   "platforms": [
    "youtube"
   ],
-  "pricing": "ver-sitio",
-  "desc": "Analítica y recomendaciones para canales pequeños y medianos de YouTube.",
-  "description_en": "Analytics and recommendations for small and mid-size YouTube channels."
+  "pricing": "de-pago",
+  "desc": "Analítica y recomendaciones para canales pequeños y medianos de YouTube, con investigación de palabras clave. Acceso solo por invitación.",
+  "description_en": "Analytics and recommendations for small and mid-size YouTube channels, with keyword research. Invitation-only access."
  },
  {
   "slug": "keywordseverywhere",
@@ -1036,9 +1036,9 @@
   "platforms": [
    "youtube"
   ],
-  "pricing": "ver-sitio",
-  "desc": "Extensión que muestra volumen de búsqueda y palabras clave relacionadas en Google y YouTube.",
-  "description_en": "Extension that shows search volume and related keywords on Google and YouTube."
+  "pricing": "freemium",
+  "desc": "Extensión que muestra volumen de búsqueda y palabras clave relacionadas en Google y YouTube (las métricas completas requieren un plan de pago).",
+  "description_en": "Extension that shows search volume and related keywords on Google and YouTube (full metrics require a paid plan)."
  },
  {
   "slug": "mubert",
@@ -1069,8 +1069,8 @@
    "instagram"
   ],
   "pricing": "ver-sitio",
-  "desc": "Catálogo de música, efectos y stock con licencia para creadores, con herramientas de IA.",
-  "description_en": "Licensed music, SFX, and stock footage for creators, with AI tools."
+  "desc": "Catálogo de música, efectos y stock con licencia para creadores, además de generadores de IA de video, imagen, voz y música.",
+  "description_en": "Licensed music, SFX, and stock footage for creators, plus AI video, image, voiceover, and music generators."
  },
  {
   "slug": "spotify-creators",
@@ -1502,5 +1502,56 @@
   "pricing": "ver-sitio",
   "desc": "Asistente de IA para YouTube: encuentra ideas con potencial, escribe guiones con tu estilo y propone títulos y miniaturas.",
   "description_en": "AI assistant for YouTube that finds promising video ideas, writes scripts in your voice, and suggests titles and thumbnails."
+ },
+ {
+  "slug": "pikzels",
+  "name": "Pikzels",
+  "url": "https://pikzels.com",
+  "categories": [
+   "miniaturas",
+   "seo-youtube"
+  ],
+  "platforms": [
+   "youtube"
+  ],
+  "pricing": "de-pago",
+  "desc": "Crea miniaturas y títulos para YouTube con IA: recrea ideas, agrégate a ti mismo con fotos y puntúa cada miniatura antes de publicar.",
+  "description_en": "Creates YouTube thumbnails and titles with AI: remix ideas, add yourself from photos, and score each thumbnail before you publish."
+ },
+ {
+  "slug": "podsqueeze",
+  "name": "Podsqueeze",
+  "url": "https://podsqueeze.com",
+  "categories": [
+   "podcasts",
+   "clips",
+   "newsletters"
+  ],
+  "platforms": [
+   "podcasts",
+   "youtube",
+   "tiktok",
+   "instagram",
+   "newsletters"
+  ],
+  "pricing": "freemium",
+  "desc": "Convierte cada episodio de tu podcast en transcripción, notas del episodio, newsletter, posts para redes y clips con subtítulos.",
+  "description_en": "Turns each podcast episode into a transcript, show notes, a newsletter, social posts, and captioned clips."
+ },
+ {
+  "slug": "viggle",
+  "name": "Viggle AI",
+  "url": "https://viggle.ai",
+  "categories": [
+   "avatares"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "pricing": "freemium",
+  "desc": "Mete cualquier personaje en un video y anímalo con el movimiento de otro clip; ideal para memes y contenido viral.",
+  "description_en": "Puts any character into a video and animates it with the motion from another clip; great for memes and viral content."
  }
 ]

@@ -82,3 +82,15 @@
 - Eliminada: Spotter Studio (cerró al público el 22-oct-2025; spotterstudio.com redirige a spotter.com, sin producto ni precios).
 - Lista NEW de build.mjs actualizada con las nuevas.
 - Próxima rotación: índices 59–68 (tras quitar spotter, empieza en looka).
+
+## Mantenimiento 23-nov-2026
+- Nuevas: Pikzels (miniaturas/seo-youtube, de-pago: planes desde $22/mes anual, solo prueba gratis), Podsqueeze (podcasts/clips/newsletters, freemium: plan Free $0 con 30 min/mes), Viggle AI (avatares, freemium: plan Free $0 con créditos diarios).
+- Revisadas (rotación, índices 59–69): looka, brandmark, socialblade, 1of10, google-trends, morningfame, keywordseverywhere, mubert, artlist, spotify-creators, buzzsprout. Enlaces vivos (200; 403 = protección anti-bot en looka/artlist, verificados con otro cliente).
+- looka: ver-sitio→de-pago (solo paquetes de pago único o suscripción Brand Kit).
+- brandmark: ver-sitio→de-pago (pago único desde $35; generar diseños es gratis) y descripción ampliada.
+- morningfame: ver-sitio→de-pago (Basic $4.90/mes, Plus $12.90/mes) y aviso de acceso solo por invitación.
+- keywordseverywhere: ver-sitio→freemium (extensión gratis con funciones básicas; volumen de búsqueda con plan de pago) y descripción aclarada.
+- artlist: descripción actualizada (ahora incluye generadores de IA de video, imagen, voz y música).
+- Descartada: Hedra (hedra.com ya es una empresa de infraestructura de inferencia, no herramienta para creadores).
+- Lista NEW de build.mjs actualizada con las nuevas.
+- Próxima rotación: índices 70–79.
