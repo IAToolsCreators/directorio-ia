@@ -94,3 +94,15 @@
 - Descartada: Hedra (hedra.com ya es una empresa de infraestructura de inferencia, no herramienta para creadores).
 - Lista NEW de build.mjs actualizada con las nuevas.
 - Próxima rotación: índices 70–79.
+
+## Mantenimiento 26-nov-2026
+- Nuevas: Tweet Hunter (redes/X, de-pago: planes desde $29/mes con prueba de 7 días), Lumen5 (edicion, freemium: plan Free $0), Hailuo AI (avatares/video con IA de MiniMax, ver-sitio: la página de planes no muestra precios legibles), Tella (edicion/grabación de pantalla, de-pago: Pro desde $16/mes, sin plan gratis visible).
+- Revisadas (rotación, índices 70–79): kit, substack, typefully, klingai, freepik, adobe-express, gling, fliki, eklipse, rask-ai. Enlaces vivos (200; 403 = protección anti-bot en freepik/adobe-express, verificados con otro cliente). Precios coinciden en kit (Free hasta 10,000 suscriptores), substack (gratis para empezar), gling y fliki (plan Free).
+- typefully: ver-sitio→freemium (plan Free con 10 posts/mes).
+- klingai: URL actualizada a kling.ai (klingai.com redirige); freemium→ver-sitio (la página de planes no muestra precios legibles); descripción ampliada.
+- freepik: renombrado a "Magnific (antes Freepik)" (el sitio confirma el cambio de marca); freemium→ver-sitio (la página de precios solo muestra planes de pago); descripción actualizada.
+- adobe-express: ver-sitio→freemium (su página de precios confirma un plan Free).
+- eklipse: freemium→ver-sitio (/pricing redirige a la home; solo menciona planes Premium de pago).
+- rask-ai: sin cambios (sigue ver-sitio: solo prueba gratis de 7 días y planes de pago).
+- Lista NEW de build.mjs actualizada con las nuevas.
+- Próxima rotación: índices 80–89.

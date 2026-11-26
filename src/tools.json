@@ -1141,14 +1141,14 @@
    "instagram",
    "newsletters"
   ],
-  "pricing": "ver-sitio",
+  "pricing": "freemium",
   "desc": "Escribe, programa y analiza publicaciones para X, LinkedIn, Threads y más, con asistente de IA.",
   "description_en": "Write, schedule, and analyze posts for X, LinkedIn, Threads, and more, with an AI assistant."
  },
  {
   "slug": "klingai",
   "name": "Kling AI",
-  "url": "https://klingai.com",
+  "url": "https://kling.ai",
   "categories": [
    "avatares"
   ],
@@ -1157,13 +1157,13 @@
    "instagram",
    "youtube"
   ],
-  "pricing": "freemium",
-  "desc": "Generador de video con IA a partir de texto o imágenes.",
-  "description_en": "AI video generator from text or images."
+  "pricing": "ver-sitio",
+  "desc": "Generador de video e imágenes con IA a partir de texto o imágenes, con control de movimiento y audio.",
+  "description_en": "AI video and image generator from text or images, with motion control and audio."
  },
  {
   "slug": "freepik",
-  "name": "Freepik",
+  "name": "Magnific (antes Freepik)",
   "url": "https://www.freepik.com",
   "categories": [
    "miniaturas",
@@ -1173,9 +1173,9 @@
    "youtube",
    "instagram"
   ],
-  "pricing": "freemium",
-  "desc": "Banco de recursos gráficos con generador de imágenes y herramientas de IA.",
-  "description_en": "Design asset library with an image generator and AI tools."
+  "pricing": "ver-sitio",
+  "desc": "Plataforma creativa con IA (antes Freepik): genera y edita imágenes, video y audio con varios modelos, e incluye un banco de más de 250 millones de recursos gráficos.",
+  "description_en": "AI creative platform (formerly Freepik): generate and edit images, video, and audio with multiple models, plus a library of 250M+ stock assets."
  },
  {
   "slug": "adobe-express",
@@ -1191,7 +1191,7 @@
    "tiktok",
    "youtube"
   ],
-  "pricing": "ver-sitio",
+  "pricing": "freemium",
   "desc": "Diseño rápido de posts, miniaturas y logos con plantillas e IA de Adobe Firefly.",
   "description_en": "Quick design for posts, thumbnails, and logos with templates and Adobe Firefly AI."
  },
@@ -1238,7 +1238,7 @@
    "instagram",
    "youtube"
   ],
-  "pricing": "freemium",
+  "pricing": "ver-sitio",
   "desc": "Convierte tus streams de Twitch, YouTube y Kick en clips verticales con subtítulos para TikTok, Reels y Shorts.",
   "description_en": "Turns your Twitch, YouTube, and Kick streams into captioned vertical clips for TikTok, Reels, and Shorts."
  },
@@ -1553,5 +1553,63 @@
   "pricing": "freemium",
   "desc": "Mete cualquier personaje en un video y anímalo con el movimiento de otro clip; ideal para memes y contenido viral.",
   "description_en": "Puts any character into a video and animates it with the motion from another clip; great for memes and viral content."
+ },
+ {
+  "slug": "tweethunter",
+  "name": "Tweet Hunter",
+  "url": "https://tweethunter.io",
+  "categories": [
+   "redes"
+  ],
+  "platforms": [],
+  "pricing": "de-pago",
+  "desc": "Herramienta con IA para crecer en X: biblioteca de tuits virales para inspirarte, redacción con IA, programación de hilos y analítica.",
+  "description_en": "AI tool for growing on X: a library of viral tweets for inspiration, AI writing, thread scheduling, and analytics."
+ },
+ {
+  "slug": "lumen5",
+  "name": "Lumen5",
+  "url": "https://lumen5.com",
+  "categories": [
+   "edicion"
+  ],
+  "platforms": [
+   "youtube",
+   "instagram",
+   "tiktok"
+  ],
+  "pricing": "freemium",
+  "desc": "Convierte artículos de blog, guiones o ideas en videos con IA, con voces generadas, plantillas y banco de imágenes, sin experiencia en edición.",
+  "description_en": "Turns blog posts, scripts, or ideas into videos with AI, with generated voices, templates, and stock media, no editing experience needed."
+ },
+ {
+  "slug": "hailuo",
+  "name": "Hailuo AI",
+  "url": "https://hailuoai.video",
+  "categories": [
+   "avatares"
+  ],
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "pricing": "ver-sitio",
+  "desc": "Generador de video e imágenes con IA de MiniMax: crea clips a partir de texto o de una imagen de referencia.",
+  "description_en": "MiniMax's AI video and image generator: creates clips from text or a reference image."
+ },
+ {
+  "slug": "tella",
+  "name": "Tella",
+  "url": "https://www.tella.com",
+  "categories": [
+   "edicion"
+  ],
+  "platforms": [
+   "youtube"
+  ],
+  "pricing": "de-pago",
+  "desc": "Graba tu pantalla y tu cámara y edita con IA: quita silencios y muletillas, agrega zooms automáticos y subtítulos; ideal para tutoriales.",
+  "description_en": "Record your screen and camera and edit with AI: remove silences and filler words, add auto zooms and subtitles; great for tutorials."
  }
 ]
