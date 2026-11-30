@@ -1318,7 +1318,7 @@
    "instagram",
    "youtube"
   ],
-  "pricing": "de-pago",
+  "pricing": "freemium",
   "desc": "Publica automáticamente tus videos en Reels, TikTok, Shorts y más, sin marcas de agua.",
   "description_en": "Automatically republish your videos to Reels, TikTok, Shorts, and more, without watermarks."
  },
@@ -1330,11 +1330,12 @@
    "redes"
   ],
   "platforms": [
-   "instagram"
+   "instagram",
+   "tiktok"
   ],
   "pricing": "de-pago",
-  "desc": "Programa y automatiza posts en X, LinkedIn, Instagram y Bluesky para hacer crecer tu audiencia.",
-  "description_en": "Schedule and automate posts on X, LinkedIn, Instagram, and Bluesky to grow your audience."
+  "desc": "Programa y automatiza posts en Instagram, Facebook, Threads, LinkedIn, TikTok y Bluesky, con IA que redacta tus próximas publicaciones.",
+  "description_en": "Schedule and automate posts on Instagram, Facebook, Threads, LinkedIn, TikTok, and Bluesky, with AI that drafts your next posts."
  },
  {
   "slug": "higgsfield",
@@ -1611,5 +1612,54 @@
   "pricing": "de-pago",
   "desc": "Graba tu pantalla y tu cámara y edita con IA: quita silencios y muletillas, agrega zooms automáticos y subtítulos; ideal para tutoriales.",
   "description_en": "Record your screen and camera and edit with AI: remove silences and filler words, add auto zooms and subtitles; great for tutorials."
+ },
+ {
+  "slug": "restream",
+  "name": "Restream",
+  "url": "https://restream.io",
+  "categories": [
+   "redes",
+   "clips"
+  ],
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram",
+   "podcasts"
+  ],
+  "pricing": "freemium",
+  "desc": "Transmite en vivo a la vez en más de 30 plataformas desde un estudio en el navegador y convierte tus mejores momentos en clips para TikTok.",
+  "description_en": "Stream live to 30+ platforms at once from a browser-based studio and turn your best moments into TikTok-ready clips."
+ },
+ {
+  "slug": "mailerlite",
+  "name": "MailerLite",
+  "url": "https://www.mailerlite.com",
+  "categories": [
+   "newsletters"
+  ],
+  "platforms": [
+   "newsletters"
+  ],
+  "pricing": "freemium",
+  "desc": "Plataforma de email marketing para enviar newsletters, con editor de arrastrar y soltar, asistente de redacción con IA, automatizaciones y landing pages.",
+  "description_en": "Email marketing platform for sending newsletters, with a drag-and-drop editor, AI writing assistant, automations, and landing pages."
+ },
+ {
+  "slug": "crayo",
+  "name": "Crayo",
+  "url": "https://crayo.ai",
+  "categories": [
+   "clips",
+   "edicion"
+  ],
+  "platforms": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "pricing": "de-pago",
+  "desc": "Editor de clips con IA: encuentra y edita automáticamente los mejores momentos de podcasts, streams y videos largos para Shorts, Reels y TikTok, con voces e imágenes de IA.",
+  "description_en": "AI clipping editor: automatically finds and edits the best moments from podcasts, streams, and long videos for Shorts, Reels, and TikTok, with AI voiceovers and images."
  }
 ]

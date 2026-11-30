@@ -106,3 +106,12 @@
 - rask-ai: sin cambios (sigue ver-sitio: solo prueba gratis de 7 días y planes de pago).
 - Lista NEW de build.mjs actualizada con las nuevas.
 - Próxima rotación: índices 80–89.
+
+## Mantenimiento 30-nov-2026
+- Nuevas: Restream (redes/clips, freemium: plan Free $0 con 2 canales a la vez; Standard $19/mes), MailerLite (newsletters, freemium: plan Free $0 hasta 250 suscriptores; incluye asistente de redacción con IA), Crayo (clips/edicion, de-pago: Hobby $29/mes, sin plan gratis visible).
+- Revisadas (rotación, índices 80–89): clipchamp, taplio, recraft, repurposeio, hypefury, higgsfield, wondercraft, predis, kittl, headliner. Enlaces vivos (200; 202 = captcha anti-bot de SiteGround en headliner, verificado con otro cliente). Precios coinciden en clipchamp, recraft, wondercraft, kittl y headliner (plan gratis), taplio (desde $39/mes con prueba de 7 días) y predis (prueba de 3 días, solo planes de pago); higgsfield sigue ver-sitio (precios no legibles).
+- repurposeio: de-pago→freemium (su página de precios ahora tiene plan Free $0 con 10 publicaciones).
+- hypefury: descripción actualizada (ya no publica en X; ahora programa en Instagram, Facebook, Threads, LinkedIn, TikTok y Bluesky; X solo aparece en su monitor de menciones); plataforma TikTok añadida.
+- Descartada por ahora: Taja AI (real y con precios verificables, pero menos conocida; queda como candidata).
+- Lista NEW de build.mjs actualizada con las nuevas.
+- Próxima rotación: índices 90–99.
