@@ -1451,7 +1451,7 @@
    "youtube",
    "instagram"
   ],
-  "pricing": "ver-sitio",
+  "pricing": "freemium",
   "desc": "Crea videos listos para publicar a partir de una idea o guion, con voz en off, imágenes con IA y publicación automática.",
   "description_en": "Creates ready-to-post videos from an idea or script, with AI voiceover, visuals, and auto-publishing."
  },
@@ -1500,9 +1500,9 @@
   "platforms": [
    "youtube"
   ],
-  "pricing": "ver-sitio",
-  "desc": "Asistente de IA para YouTube: encuentra ideas con potencial, escribe guiones con tu estilo y propone títulos y miniaturas.",
-  "description_en": "AI assistant for YouTube that finds promising video ideas, writes scripts in your voice, and suggests titles and thumbnails."
+  "pricing": "freemium",
+  "desc": "Asistente de IA para YouTube: encuentra ideas con potencial, escribe guiones con tu estilo, propone títulos y miniaturas y puede generar el video terminado.",
+  "description_en": "AI assistant for YouTube that finds promising video ideas, writes scripts in your voice, suggests titles and thumbnails, and can generate the finished video."
  },
  {
   "slug": "pikzels",
@@ -1661,5 +1661,54 @@
   "pricing": "de-pago",
   "desc": "Editor de clips con IA: encuentra y edita automáticamente los mejores momentos de podcasts, streams y videos largos para Shorts, Reels y TikTok, con voces e imágenes de IA.",
   "description_en": "AI clipping editor: automatically finds and edits the best moments from podcasts, streams, and long videos for Shorts, Reels, and TikTok, with AI voiceovers and images."
+ },
+ {
+  "slug": "manychat",
+  "name": "Manychat",
+  "url": "https://manychat.com",
+  "categories": [
+   "redes"
+  ],
+  "platforms": [
+   "instagram",
+   "tiktok"
+  ],
+  "pricing": "freemium",
+  "desc": "Automatiza los DMs y comentarios de Instagram y TikTok: responde al instante (también con IA), envía enlaces, recoge correos y convierte seguidores en clientes.",
+  "description_en": "Automates Instagram and TikTok DMs and comments: replies instantly (including with AI), sends links, collects emails, and turns followers into customers."
+ },
+ {
+  "slug": "spikes",
+  "name": "Spikes Studio",
+  "url": "https://www.spikes.studio",
+  "categories": [
+   "clips",
+   "redes"
+  ],
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "pricing": "freemium",
+  "desc": "Encuentra los mejores momentos de tus videos y streams y los convierte en clips verticales con subtítulos, títulos y hashtags, listos para programar en redes.",
+  "description_en": "Finds the best moments in your videos and streams and turns them into vertical clips with captions, titles, and hashtags, ready to schedule on social media."
+ },
+ {
+  "slug": "topaz",
+  "name": "Topaz Labs",
+  "url": "https://www.topazlabs.com",
+  "categories": [
+   "edicion",
+   "miniaturas"
+  ],
+  "platforms": [
+   "youtube",
+   "instagram",
+   "tiktok"
+  ],
+  "pricing": "de-pago",
+  "desc": "Mejora videos e imágenes con IA: escala a mayor resolución, quita ruido y desenfoque, crea cámara lenta y convierte video SDR a HDR.",
+  "description_en": "Enhances videos and images with AI: upscales resolution, removes noise and blur, creates slow motion, and converts SDR video to HDR."
  }
 ]

@@ -115,3 +115,13 @@
 - Descartada por ahora: Taja AI (real y con precios verificables, pero menos conocida; queda como candidata).
 - Lista NEW de build.mjs actualizada con las nuevas.
 - Próxima rotación: índices 90–99.
+
+## Mantenimiento 3-dic-2026
+- Nuevas: Manychat (redes, freemium: plan Free sin tarjeta; Essential desde $14/mes anual; IA para responder DMs y comentarios en Pro), Spikes Studio (clips/redes, freemium: plan Basic $0 con marca de agua y 720p; PRO+ $14.09/mes anual), Topaz Labs (edicion/miniaturas, de-pago: Topaz for Web Video $29/mes, Image $19/mes, Studio $499/año).
+- Revisadas (rotación, índices 90–99): quso, zebracat, cleanvoice, pippit, subscribr, pikzels, podsqueeze, viggle, tweethunter, lumen5. Enlaces vivos (200). Precios coinciden en quso, pippit, podsqueeze (plan Free $0), viggle y lumen5 (freemium); cleanvoice, pikzels y tweethunter (solo prueba gratis + planes de pago).
+- zebracat: ver-sitio→freemium (su página de precios ahora tiene plan Free: 1 video de 40 s con marca de agua, sin tarjeta).
+- subscribr: ver-sitio→freemium (plan Free $0 permanente: 1 canal, ideas e intel); descripción ampliada (ahora también genera el video terminado).
+- Revisión rápida de todos los enlaces: sin enlaces rotos; 403/000 solo por protección anti-bot (Cloudflare/SiteGround) en perplexity, claude, turboscribe, leonardo, midjourney, looka, socialblade, artlist, adobe-express, freepik, manychat y headliner (verificados con otro cliente).
+- Descartada: Hedra (su web ahora se centra en "Model Factory" y cómputo GPU para empresas; ya no es una herramienta clara para creadores). Taja AI sigue como candidata (de-pago, $19/mes con 7 días de prueba).
+- Lista NEW de build.mjs actualizada con las nuevas.
+- Próxima rotación: índices 100–107 y luego 0–1.
