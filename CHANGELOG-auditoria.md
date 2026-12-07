@@ -125,3 +125,11 @@
 - Descartada: Hedra (su web ahora se centra en "Model Factory" y cómputo GPU para empresas; ya no es una herramienta clara para creadores). Taja AI sigue como candidata (de-pago, $19/mes con 7 días de prueba).
 - Lista NEW de build.mjs actualizada con las nuevas.
 - Próxima rotación: índices 100–107 y luego 0–1.
+
+## Mantenimiento 7-dic-2026
+- Nuevas: Krea AI (miniaturas/avatares, freemium: plan Free $0 con 100 unidades/día sin tarjeta; Basic desde $5/mes anual), Edits de Instagram (edicion/subtitulos, gratis: app de Meta para iOS, Android y Mac, "Download for free", exportación sin marca de agua), Publer (redes, freemium: plan Free para siempre con 3 cuentas y 10 publicaciones programadas por cuenta; planes Professional/Business de pago).
+- Revisadas (rotación, índices 100–107 y 0–1): hailuo, tella, restream, mailerlite, crayo, manychat, spikes, topaz, chatgpt, claude. Enlaces vivos (200; 403 = protección anti-bot en manychat/claude). Precios coinciden en tella (Pro $16/mes, solo de pago), restream (Free $0 para siempre), mailerlite (Free $0, 250 suscriptores), crayo (Hobby/Clipper/Pro, solo de pago), spikes (Basic $0); hailuo sigue ver-sitio (precios no legibles sin JS); chatgpt/claude siguen ver-sitio.
+- Revisión rápida de todos los enlaces: sin enlaces rotos; 403 solo por anti-bot (perplexity, claude, turboscribe, leonardo, looka, socialblade, artlist, adobe-express, freepik, manychat, midjourney); edits.instagram.com da 500 intermitente a clientes automatizados (200 al reintentar); later.com timeout puntual (200 al reintentar).
+- Descartada: Beatoven.ai (su página de precios da 404 y la portada muestra texto de relleno "Lorem ipsum" ajeno a la herramienta; revisar más adelante). Taja AI sigue como candidata.
+- Lista NEW de build.mjs actualizada con las nuevas.
+- Próxima rotación: índices 2–11.

@@ -1710,5 +1710,53 @@
   "pricing": "de-pago",
   "desc": "Mejora videos e imágenes con IA: escala a mayor resolución, quita ruido y desenfoque, crea cámara lenta y convierte video SDR a HDR.",
   "description_en": "Enhances videos and images with AI: upscales resolution, removes noise and blur, creates slow motion, and converts SDR video to HDR."
+ },
+ {
+  "slug": "krea",
+  "name": "Krea AI",
+  "url": "https://www.krea.ai",
+  "categories": [
+   "miniaturas",
+   "avatares"
+  ],
+  "platforms": [
+   "youtube",
+   "instagram",
+   "tiktok"
+  ],
+  "pricing": "freemium",
+  "desc": "Estudio creativo con IA para generar, editar y escalar imágenes y videos con varios modelos en un solo lugar, incluso en tiempo real.",
+  "description_en": "AI creative studio to generate, edit, and upscale images and videos with multiple models in one place, including in real time."
+ },
+ {
+  "slug": "edits",
+  "name": "Edits (Instagram)",
+  "url": "https://edits.instagram.com",
+  "categories": [
+   "edicion",
+   "subtitulos"
+  ],
+  "platforms": [
+   "instagram"
+  ],
+  "pricing": "gratis",
+  "desc": "App de edición de video de Instagram para el celular y Mac: línea de tiempo precisa, subtítulos automáticos, pantalla verde, animación de imágenes con IA y exportación sin marca de agua.",
+  "description_en": "Instagram's video editing app for phone and Mac: precise timeline, auto captions, green screen, AI image animation, and watermark-free exports."
+ },
+ {
+  "slug": "publer",
+  "name": "Publer",
+  "url": "https://publer.com",
+  "categories": [
+   "redes"
+  ],
+  "platforms": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "pricing": "freemium",
+  "desc": "Programa publicaciones, Reels, Shorts y videos de TikTok en muchas redes desde un calendario, con asistente de IA para textos, enlace en bio y analíticas.",
+  "description_en": "Schedule posts, Reels, Shorts, and TikTok videos across many networks from one calendar, with an AI assistant for captions, link in bio, and analytics."
  }
 ]
