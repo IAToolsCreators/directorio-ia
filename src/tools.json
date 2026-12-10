@@ -139,7 +139,7 @@
  {
   "slug": "runway",
   "name": "Runway",
-  "url": "https://runwayml.com",
+  "url": "https://runway.com",
   "categories": [
    "edicion",
    "avatares"
@@ -1758,5 +1758,56 @@
   "pricing": "freemium",
   "desc": "Programa publicaciones, Reels, Shorts y videos de TikTok en muchas redes desde un calendario, con asistente de IA para textos, enlace en bio y analíticas.",
   "description_en": "Schedule posts, Reels, Shorts, and TikTok videos across many networks from one calendar, with an AI assistant for captions, link in bio, and analytics."
+ },
+ {
+  "slug": "taja",
+  "name": "Taja AI",
+  "url": "https://www.taja.ai",
+  "categories": [
+   "seo-youtube",
+   "clips"
+  ],
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "pricing": "de-pago",
+  "desc": "Optimiza tus videos largos de YouTube para SEO y los convierte en Shorts, clips con subtítulos, miniaturas y publicaciones que puedes programar en todas tus redes.",
+  "description_en": "Optimizes your long-form YouTube videos for SEO and turns them into Shorts, captioned clips, thumbnails, and posts you can schedule across all your social channels."
+ },
+ {
+  "slug": "swell",
+  "name": "Swell AI",
+  "url": "https://www.swellai.com",
+  "categories": [
+   "podcasts",
+   "newsletters"
+  ],
+  "platforms": [
+   "podcasts",
+   "newsletters",
+   "youtube"
+  ],
+  "pricing": "freemium",
+  "desc": "Convierte episodios de podcast o videos en transcripciones, notas del episodio, artículos, newsletters, clips y publicaciones para redes con la voz de tu marca.",
+  "description_en": "Turns podcast episodes or videos into transcripts, show notes, articles, newsletters, clips, and social posts in your brand voice."
+ },
+ {
+  "slug": "google-flow",
+  "name": "Google Flow",
+  "url": "https://flow.google.com",
+  "categories": [
+   "edicion",
+   "avatares"
+  ],
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "pricing": "ver-sitio",
+  "desc": "Estudio creativo de Google para generar y editar video e imágenes con IA (Veo, Nano Banana): mantiene personajes consistentes entre tomas y arma escenas completas.",
+  "description_en": "Google's AI creative studio for generating and editing video and images (Veo, Nano Banana): keeps characters consistent across shots and assembles full scenes."
  }
 ]

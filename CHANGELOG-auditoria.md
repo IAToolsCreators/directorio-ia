@@ -133,3 +133,12 @@
 - Descartada: Beatoven.ai (su página de precios da 404 y la portada muestra texto de relleno "Lorem ipsum" ajeno a la herramienta; revisar más adelante). Taja AI sigue como candidata.
 - Lista NEW de build.mjs actualizada con las nuevas.
 - Próxima rotación: índices 2–11.
+
+## Mantenimiento 10-dic-2026
+- Nuevas: Taja AI (seo-youtube/clips, de-pago: Starter $19.99/mes o $15.99/mes anual, Professional $49.99, Teams $99.99; prueba gratis), Swell AI (podcasts/newsletters, freemium: plan Hobby $0 con 1 subida al mes; Studio $29/mes, Agency $49/mes, pago por uso $8.99 por 60 min), Google Flow (edicion/avatares, ver-sitio: estudio de video con IA de Google; la web requiere JS y no muestra precios legibles).
+- Revisadas (rotación, índices 2–11): gemini, perplexity, jasper, copyai, capcut, descript, runway, veed, kapwing, invideo. Enlaces vivos (200; 403 = anti-bot en perplexity). Precios coinciden: jasper (Pro $69/mes o $59 anual, prueba de 7 días, solo de pago), capcut (Free MXN 0), descript (Free $0; Hobbyist desde $16/mes), runway (Free $0 para siempre, 125 créditos únicos), veed ("Start for free"), kapwing (Free $0, 10 créditos). copyai sigue ver-sitio (plan Chat $29/mes; ahora plataforma GTM para ventas/marketing, descripción ya lo refleja); invideo sigue ver-sitio (Basic $9/mes, no se ve plan gratis en la página de precios). Descripciones correctas en ambos idiomas.
+- Runway: URL actualizada de runwayml.com a runway.com (el dominio anterior redirige al nuevo).
+- Revisión rápida de todos los enlaces: sin enlaces rotos; 403 solo por anti-bot (perplexity, claude, turboscribe, leonardo, looka, artlist, adobe-express, freepik, manychat, midjourney); headliner.app timeout puntual (200 al reintentar).
+- Descartadas: Spotter Studio (spotterstudio.com ahora redirige a spotter.com, sitio de alianzas marcas–creadores sin la herramienta), Podium (podium.page no respondió).
+- Lista NEW de build.mjs actualizada con las nuevas.
+- Próxima rotación: índices 12–21.
