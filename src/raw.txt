@@ -37,7 +37,6 @@ ideogram|Ideogram|https://ideogram.ai|miniaturas,branding|youtube,instagram|free
 firefly|Adobe Firefly|https://firefly.adobe.com|miniaturas,branding|youtube,instagram|freemium|IA generativa de Adobe para imágenes y efectos de texto.
 canva|Canva|https://www.canva.com|miniaturas,branding,redes|youtube,instagram,tiktok|freemium|Diseño gráfico fácil con funciones de IA (Magic Studio).
 photoroom|Photoroom|https://www.photoroom.com|miniaturas|instagram,youtube|freemium|Quita fondos y crea fotos de producto con IA.
-removebg|remove.bg|https://www.remove.bg|miniaturas|youtube,instagram|freemium|Elimina el fondo de imágenes automáticamente.
 heygen|HeyGen|https://www.heygen.com|avatares,voz|youtube,tiktok,instagram|freemium|Avatares con IA y traducción de video con sincronización de labios.
 synthesia|Synthesia|https://www.synthesia.io|avatares|youtube|freemium|Videos con presentadores virtuales a partir de texto.
 did|D-ID|https://www.d-id.com|avatares|youtube,tiktok|freemium|Anima fotos y crea avatares parlantes.

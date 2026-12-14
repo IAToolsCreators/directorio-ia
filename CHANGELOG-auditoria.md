@@ -142,3 +142,16 @@
 - Descartadas: Spotter Studio (spotterstudio.com ahora redirige a spotter.com, sitio de alianzas marcas–creadores sin la herramienta), Podium (podium.page no respondió).
 - Lista NEW de build.mjs actualizada con las nuevas.
 - Próxima rotación: índices 12–21.
+
+## Mantenimiento 14-dic-2026
+- Nuevas: ViewStats (seo-youtube/guiones, freemium: sitio gratis con cuenta gratuita, plan Pro y Business desde $249/mes; analítica de YouTube con videos atípicos, competidores, búsqueda de miniaturas y alertas), FireCut (edicion/subtitulos, de-pago: plugin de IA para Premiere Pro y DaVinci Resolve, prueba gratis de 7 días y planes Starter/Pro/Max), Planoly (redes, freemium: plan gratis en la app móvil con 10 subidas al mes; Growth $38/mes y Pro $64/mes con 14 días de prueba).
+- Revisadas (rotación, índices 12–21): pictory, filmora, opusclip, vizard, klap, submagic, munch, elevenlabs, murf, adobepodcast. Enlaces vivos (200). Precios coinciden: pictory (Starter desde $25/mes anual, prueba gratis, solo de pago), opusclip (Free $0 para siempre, 60 créditos), vizard (Free $0, 60 créditos), submagic (Starter $12/mes anual, sin plan gratis), munch (prueba de 7 días, Essential $38/mes anual), elevenlabs (Free $0); filmora sigue ver-sitio (precios no legibles).
+- klap: ver-sitio→de-pago (solo prueba con 1 video; Basic $14.50/mes anual o $29 mensual).
+- murf: ver-sitio→freemium (plan Free $0 sin tarjeta, 10 minutos).
+- pictory: descripción actualizada (ahora crea video desde guion, artículo, URL o diapositivas, con avatares y voces IA, edición por texto y clips); plataformas TikTok e Instagram añadidas.
+- adobepodcast: descripción ampliada (también graba invitados remotos y edita audio como texto).
+- Quitada: remove.bg (su web independiente cerró el 1-dic-2026; remove.bg ahora redirige al Background Remover de Canva y la API pasó a Leonardo.ai).
+- Revisión rápida de todos los enlaces: sin otros enlaces rotos ni redirecciones a otro dominio; 403 solo por anti-bot (claude, perplexity, turboscribe, leonardo, midjourney, socialblade, looka, artlist, adobe-express, freepik, manychat); headliner timeout puntual y edits 500 intermitente (200 al reintentar).
+- Descartadas: Sora (OpenAI la descontinuó: app/web el 26-abr-2026 y API el 24-sep-2026), NotebookLM (notebooklm.google.com ahora redirige a "Gemini Notebook"; revisar más adelante), AutoPod (válida, de-pago $29/mes con 30 días de prueba; queda como candidata).
+- Lista NEW de build.mjs actualizada con las nuevas.
+- Próxima rotación: índices 22–31.

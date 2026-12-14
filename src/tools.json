@@ -213,11 +213,13 @@
    "clips"
   ],
   "platforms": [
-   "youtube"
+   "youtube",
+   "tiktok",
+   "instagram"
   ],
   "pricing": "de-pago",
-  "desc": "Convierte textos y artículos largos en videos cortos.",
-  "description_en": "Turns long text and articles into short videos."
+  "desc": "Crea videos a partir de un guion, un artículo, una URL o diapositivas, con avatares y voces con IA y subtítulos; también edita por texto y saca clips cortos de videos largos.",
+  "description_en": "Creates videos from a script, article, URL, or slide deck, with AI avatars, voices, and captions; it also lets you edit by text and pull short clips from long videos."
  },
  {
   "slug": "filmora",
@@ -278,7 +280,7 @@
    "instagram",
    "youtube"
   ],
-  "pricing": "ver-sitio",
+  "pricing": "de-pago",
   "desc": "Genera shorts virales a partir de videos de YouTube.",
   "description_en": "Creates viral-ready Shorts from your YouTube videos."
  },
@@ -342,7 +344,7 @@
   "platforms": [
    "youtube"
   ],
-  "pricing": "ver-sitio",
+  "pricing": "freemium",
   "desc": "Generador de voces en off para videos y presentaciones.",
   "description_en": "Voiceover generator for videos and presentations."
  },
@@ -359,8 +361,8 @@
    "youtube"
   ],
   "pricing": "ver-sitio",
-  "desc": "Mejora la voz grabada y elimina ruido con un clic (Enhance Speech).",
-  "description_en": "One-click speech enhancement that cleans up noisy recordings (Enhance Speech)."
+  "desc": "Mejora la voz grabada y elimina ruido y eco con un clic (Enhance Speech); también graba con invitados remotos y edita audio como si fuera un documento de texto.",
+  "description_en": "One-click speech enhancement that removes noise and echo (Enhance Speech); it also records remote guests and lets you edit audio like a text document."
  },
  {
   "slug": "krisp",
@@ -626,21 +628,6 @@
   "pricing": "ver-sitio",
   "desc": "Quita fondos y crea fotos de producto con IA.",
   "description_en": "Removes backgrounds and creates product photos with AI."
- },
- {
-  "slug": "removebg",
-  "name": "remove.bg",
-  "url": "https://www.remove.bg",
-  "categories": [
-   "miniaturas"
-  ],
-  "platforms": [
-   "youtube",
-   "instagram"
-  ],
-  "pricing": "ver-sitio",
-  "desc": "Elimina el fondo de imágenes automáticamente.",
-  "description_en": "Automatically removes image backgrounds."
  },
  {
   "slug": "heygen",
@@ -1809,5 +1796,53 @@
   "pricing": "ver-sitio",
   "desc": "Estudio creativo de Google para generar y editar video e imágenes con IA (Veo, Nano Banana): mantiene personajes consistentes entre tomas y arma escenas completas.",
   "description_en": "Google's AI creative studio for generating and editing video and images (Veo, Nano Banana): keeps characters consistent across shots and assembles full scenes."
+ },
+ {
+  "slug": "viewstats",
+  "name": "ViewStats",
+  "url": "https://www.viewstats.com",
+  "categories": [
+   "seo-youtube",
+   "guiones"
+  ],
+  "platforms": [
+   "youtube"
+  ],
+  "pricing": "freemium",
+  "desc": "Analítica de YouTube que traslada a herramientas la fórmula de MrBeast: encuentra videos atípicos que superan su promedio, sigue a tus competidores, analiza las miniaturas que funcionan en tu nicho y recibe alertas de tendencias.",
+  "description_en": "YouTube analytics that turns the MrBeast formula into tools: find outlier videos that beat their channel average, track competitors, study the thumbnails that work in your niche, and get trend alerts."
+ },
+ {
+  "slug": "firecut",
+  "name": "FireCut",
+  "url": "https://firecut.ai",
+  "categories": [
+   "edicion",
+   "subtitulos"
+  ],
+  "platforms": [
+   "youtube",
+   "podcasts",
+   "tiktok"
+  ],
+  "pricing": "de-pago",
+  "desc": "Plugin de IA para Premiere Pro y DaVinci Resolve que corta silencios y muletillas, añade subtítulos, zooms, capítulos y B-roll, edita podcasts multicámara y saca clips cortos.",
+  "description_en": "AI plugin for Premiere Pro and DaVinci Resolve that cuts silences and filler words, adds captions, zooms, chapters, and B-roll, edits multicam podcasts, and pulls short clips."
+ },
+ {
+  "slug": "planoly",
+  "name": "Planoly",
+  "url": "https://www.planoly.com",
+  "categories": [
+   "redes"
+  ],
+  "platforms": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "pricing": "freemium",
+  "desc": "Planificador visual para Instagram, TikTok y otras redes: programa y publica automáticamente, escribe con su asistente de IA, automatiza DMs de Instagram y vende desde su tienda en el enlace de tu bio.",
+  "description_en": "Visual planner for Instagram, TikTok, and other networks: schedule and auto-post, write with its AI assistant, automate Instagram DMs, and sell from its link-in-bio store."
  }
 ]
