@@ -374,9 +374,9 @@
   "platforms": [
    "podcasts"
   ],
-  "pricing": "ver-sitio",
-  "desc": "Cancelación de ruido con IA en tiempo real.",
-  "description_en": "Real-time AI noise cancellation."
+  "pricing": "de-pago",
+  "desc": "Cancelación de ruido con IA en tiempo real para llamadas y grabaciones, con notetaker de IA que transcribe, graba y resume tus reuniones.",
+  "description_en": "Real-time AI noise cancellation for calls and recordings, plus an AI note-taker that transcribes, records, and summarizes your meetings."
  },
  {
   "slug": "auphonic",
@@ -405,7 +405,7 @@
    "youtube",
    "podcasts"
   ],
-  "pricing": "ver-sitio",
+  "pricing": "freemium",
   "desc": "Separa voces e instrumentos de cualquier pista de audio.",
   "description_en": "Splits vocals and instruments from any audio track."
  },
@@ -421,7 +421,7 @@
    "podcasts",
    "youtube"
   ],
-  "pricing": "freemium",
+  "pricing": "de-pago",
   "desc": "Graba podcasts y video en alta calidad remota, con transcripción y clips con IA.",
   "description_en": "Record studio-quality remote podcasts and video, with AI transcripts and clips."
  },
@@ -437,9 +437,9 @@
    "podcasts",
    "newsletters"
   ],
-  "pricing": "ver-sitio",
-  "desc": "Convierte episodios en notas, resúmenes, posts y newsletters.",
-  "description_en": "Turns episodes into show notes, summaries, posts, and newsletters."
+  "pricing": "de-pago",
+  "desc": "Convierte episodios en notas, resúmenes, posts, newsletters, carruseles y clips verticales con subtítulos.",
+  "description_en": "Turns episodes into show notes, summaries, posts, newsletters, carousels, and captioned vertical clips."
  },
  {
   "slug": "podcastle",
@@ -499,7 +499,7 @@
    "youtube",
    "podcasts"
   ],
-  "pricing": "ver-sitio",
+  "pricing": "freemium",
   "desc": "Transcripción y subtítulos con IA y servicios revisados por personas; hoy también enfocada en equipos legales y de investigación.",
   "description_en": "AI transcription and captions plus human-verified services, now also focused on legal and investigative teams."
  },
@@ -515,8 +515,8 @@
    "podcasts"
   ],
   "pricing": "freemium",
-  "desc": "Transcripción y subtítulos en más de 100 idiomas.",
-  "description_en": "Transcription and subtitles in 100+ languages."
+  "desc": "Transcripción, subtítulos y traducción en más de 150 idiomas, con IA o revisión humana y notetaker de IA para reuniones.",
+  "description_en": "Transcription, subtitles, and translation in 150+ languages, with AI or human review and an AI meeting note-taker."
  },
  {
   "slug": "turboscribe",
@@ -1844,5 +1844,59 @@
   "pricing": "freemium",
   "desc": "Planificador visual para Instagram, TikTok y otras redes: programa y publica automáticamente, escribe con su asistente de IA, automatiza DMs de Instagram y vende desde su tienda en el enlace de tu bio.",
   "description_en": "Visual planner for Instagram, TikTok, and other networks: schedule and auto-post, write with its AI assistant, automate Instagram DMs, and sell from its link-in-bio store."
+ },
+ {
+  "slug": "autopod",
+  "name": "AutoPod",
+  "url": "https://www.autopod.fm",
+  "categories": [
+   "edicion",
+   "podcasts",
+   "clips"
+  ],
+  "platforms": [
+   "podcasts",
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "pricing": "de-pago",
+  "desc": "Plugins para Premiere Pro (también disponible para DaVinci Resolve) que editan automáticamente podcasts y shows en video multicámara (hasta 10 cámaras y 10 micrófonos), crean clips para redes en vertical, cuadrado y horizontal, y hacen jump cuts según los silencios.",
+  "description_en": "Premiere Pro plugins (also available for DaVinci Resolve) that automatically edit multicam video podcasts and shows (up to 10 cameras and 10 mics), create vertical, square, and horizontal social clips, and add jump cuts based on silence."
+ },
+ {
+  "slug": "vrew",
+  "name": "Vrew",
+  "url": "https://vrew.ai",
+  "categories": [
+   "edicion",
+   "subtitulos",
+   "voz"
+  ],
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "pricing": "freemium",
+  "desc": "Editor de video con IA en el que editas como si fuera un documento: transcribe y subtitula automáticamente, quita silencios con un clic, corrige frases regenerando tu propia voz y crea voces, imágenes y guiones con IA.",
+  "description_en": "AI video editor that lets you edit like a document: it auto-transcribes and captions, removes silences in one click, fixes lines by regenerating your own voice, and creates AI voiceovers, images, and scripts."
+ },
+ {
+  "slug": "aiva",
+  "name": "AIVA",
+  "url": "https://www.aiva.ai",
+  "categories": [
+   "musica"
+  ],
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram",
+   "podcasts"
+  ],
+  "pricing": "freemium",
+  "desc": "Asistente de IA que compone música original en más de 250 estilos en segundos; puedes editar las pistas y descargarlas en MP3, MIDI o WAV. Sus planes de pago permiten monetizar en YouTube, TikTok e Instagram (el plan gratis es solo para uso no comercial).",
+  "description_en": "AI assistant that composes original music in 250+ styles in seconds; edit the tracks and download them as MP3, MIDI, or WAV. Paid plans let you monetize on YouTube, TikTok, and Instagram (the free plan is non-commercial only)."
  }
 ]

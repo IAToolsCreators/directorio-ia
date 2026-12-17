@@ -155,3 +155,17 @@
 - Descartadas: Sora (OpenAI la descontinuó: app/web el 26-abr-2026 y API el 24-sep-2026), NotebookLM (notebooklm.google.com ahora redirige a "Gemini Notebook"; revisar más adelante), AutoPod (válida, de-pago $29/mes con 30 días de prueba; queda como candidata).
 - Lista NEW de build.mjs actualizada con las nuevas.
 - Próxima rotación: índices 22–31.
+
+## Mantenimiento 17-dic-2026
+- Nuevas: AutoPod (edicion/podcasts/clips, de-pago: Individual $29/mes por licencia con 30 días de prueba; plugins para Premiere Pro y DaVinci Resolve que editan podcasts multicámara, crean clips para redes y jump cuts; el dominio oficial es autopod.fm, autopod.ai no responde), Vrew (edicion/subtitulos/voz, freemium: plan Free $0 para siempre con 200 créditos/mes; Light $118.99/año), AIVA (musica, freemium: plan Free €0 para siempre solo uso no comercial con 3 descargas/mes; Standard €11/mes y Pro €33/mes anual para monetizar).
+- Revisadas (rotación, índices 22–31): krisp, auphonic, lalalai, riverside, castmagic, podcastle (Async), otter, whisper, rev, happyscribe. Enlaces vivos (200). Precios coinciden en auphonic (Free 2 h/mes), Async (Free $0), otter (Basic Free para siempre) y happyscribe (plan Free); whisper sigue gratis (repo de código abierto activo, no archivado).
+- krisp: ver-sitio→de-pago (solo prueba gratis de 7 días; Core $8/usuario/mes anual); descripción ampliada (ahora también notetaker de IA que transcribe, graba y resume reuniones).
+- lalalai: ver-sitio→freemium (plan Starter "Always free"; Lite $7.5/mes y Pro $15/mes anual).
+- riverside: freemium→de-pago (la página de precios solo muestra planes de pago con 14 días de prueba, Pro desde $24/mes anual; el código de la página indica que el plan Free está "temporalmente oculto", revisar en la próxima vuelta).
+- castmagic: ver-sitio→de-pago (Hobby $19/mes anual, sin plan gratis); descripción ampliada (carruseles y clips verticales con subtítulos).
+- rev: ver-sitio→freemium (plan Free con 45 minutos de transcripción IA al mes).
+- happyscribe: descripción actualizada (ahora más de 150 idiomas, traducción, revisión humana y notetaker de IA).
+- Revisión rápida de todos los enlaces: sin enlaces rotos ni redirecciones a otro dominio; 403 solo por anti-bot (perplexity, claude, turboscribe, leonardo, looka, socialblade, midjourney, artlist, adobe-express, freepik, manychat); headliner timeout puntual y edits 500 intermitente (200 al reintentar).
+- Candidata para una próxima vuelta: Mailchimp (newsletters, plan Free $0 hasta 250 contactos, herramientas de IA).
+- Lista NEW de build.mjs actualizada con las nuevas.
+- Próxima rotación: índices 32–41.
